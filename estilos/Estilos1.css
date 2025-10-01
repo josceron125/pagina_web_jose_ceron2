@@ -1,0 +1,77 @@
+h1{
+    font-size: 80px;
+    font-family: Arial;
+    color:rgb(3, 28, 255);
+    text-align:center;
+}
+
+h2{
+    font-size: 40px;
+    font-family:Verdana;
+    color: brown;
+    text-align: center;
+    
+}
+h3{
+    font-size: 40px;
+    font-family: verdana;
+    color:brown;
+    text-align: center;
+}
+.texto1, .texto2 {
+    width: 60%;
+    margin: 30px auto;          
+    padding: 20px;
+    border: 2px solid black;
+    font-size: 25px;
+    font-family: Arial;
+    color: rgb(0, 0, 0);
+    text-align: center;         
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);  
+    border-radius: 8px;         
+    background-color: #ffd9de;  
+}
+
+
+h4{ 
+    font-size: 30px;
+    font-family: Verdana;
+    color: brown;
+    text-align: center
+}
+
+p {
+  margin: 50px auto;
+  font-size: 20px;
+  text-align: center;
+  max-width: 1200px;
+  line-height: 1.2;
+}
+
+.tabla {
+  border-collapse: collapse;
+  width: 50%;
+  margin: 20px auto;
+  background-color: #ffea7360;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgb(0, 0, 0);
+}
+
+.tabla td {
+  border: 2px solid #000000;
+  padding: 15px;
+  text-align: center;
+  font-size: 16px;
+}
+.tabla-servicios tr:nth-child(even) {
+  background-color: #00000060;
+}
+.pie-pagina {
+    background-color: #73b743;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    margin: 30px auto;        
+}
